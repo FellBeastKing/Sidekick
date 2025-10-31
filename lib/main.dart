@@ -596,9 +596,9 @@ class DeviceStore extends ChangeNotifier {
     );
     addDevice(
       Device(
-        id: '860000000000002',
+        id: '861629051520074',
         name: 'Son',
-        phone: '+27215551234',
+        phone: '+27682406286',
         location: LatLng(-33.9249, 18.4241), // Cape Town
         batteryLevel: 45,
       ),
@@ -661,7 +661,7 @@ class DemoUpdateService {
         }
       }
 
-      final sosFlip = _rng.nextDouble() < 0.05; // 5% chance to toggle SOS
+      final sosFlip = _rng.nextDouble() < 0.5; // 5% chance to toggle SOS
       final batteryChange =
           _rng.nextDouble() < 0.15; // 15% chance to update battery
 
@@ -1752,11 +1752,11 @@ class _DeviceListPane extends StatelessWidget {
                   icon: const Icon(Icons.phone),
                   onPressed: () => _callNumber(d.phone),
                 ),
-                IconButton(
-                  tooltip: 'Remove',
-                  icon: const Icon(Icons.delete_outline),
-                  onPressed: () => store.removeDevice(d.id),
-                ),
+                // IconButton(
+                //   tooltip: 'Remove',
+                //   icon: const Icon(Icons.delete_outline),
+                //   onPressed: () => store.removeDevice(d.id),
+                // ),
               ],
             ),
           ),
