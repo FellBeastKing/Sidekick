@@ -20,7 +20,7 @@
 
 import 'dart:async';
 import 'dart:convert';
-import 'dart:io';
+//import 'dart:io';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
@@ -587,9 +587,9 @@ class DeviceStore extends ChangeNotifier {
     // Seed with two example devices around Johannesburg & Cape Town.
     addDevice(
       Device(
-        id: '860000000000001',
+        id: '862667089839784',
         name: 'Daughter',
-        phone: '+27115551234',
+        phone: '+61493561376',
         location: LatLng(-26.2041, 28.0473), // Johannesburg
         batteryLevel: 85,
       ),
@@ -630,7 +630,7 @@ class DemoUpdateService {
 
   Stream<DeviceUpdate> _tick() async* {
     // Two device IDs matched to the seeded store
-    const ids = ['860000000000001', '860000000000002'];
+    const ids = ['862667089839784', '861629051520074'];
 
     // Last known locations to jitter around
     final last = {
@@ -661,7 +661,7 @@ class DemoUpdateService {
         }
       }
 
-      final sosFlip = _rng.nextDouble() < 0.5; // 5% chance to toggle SOS
+      final sosFlip = _rng.nextDouble() < 0.1; // 10% chance to toggle SOS
       final batteryChange =
           _rng.nextDouble() < 0.15; // 15% chance to update battery
 
