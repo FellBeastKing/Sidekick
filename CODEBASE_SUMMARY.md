@@ -228,7 +228,7 @@ class DeviceUpdate {
 The application is configured for deployment across multiple platforms:
 
 #### Android
-- **Package**: `com.example.ev04_tracker`
+- **Package**: `com.test.ev04_tracker`
 - **Target SDK**: Modern Android versions
 - **Permissions**: Standard Flutter permissions
 - **Launch Configuration**: Single-top activity mode

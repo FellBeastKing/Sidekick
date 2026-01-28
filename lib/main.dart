@@ -1841,7 +1841,7 @@ class _MapPane extends StatelessWidget {
       children: [
         TileLayer(
           urlTemplate: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
-          userAgentPackageName: 'com.example.ev04_tracker',
+          userAgentPackageName: 'test.example.ev04_tracker',
         ),
         PolylineLayer(
           polylines: [
