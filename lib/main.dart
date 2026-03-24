@@ -559,7 +559,7 @@ class DeviceStore extends ChangeNotifier {
     }
   }
 
-  // ---- MQTT Integration ----
+  // ---- MQTT Integration -----
   Future<void> connectToMqtt() async {
     try {
       final connected = await _mqttService.connect();
